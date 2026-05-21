@@ -1,0 +1,38 @@
+# ==========================================
+# Git Ignore Rules - Amazon Food Review Project
+# ==========================================
+
+# Local SQLite Database (User Credentials)
+# This file stores dynamic state and credentials, and must NOT be committed to git.
+Code/users.db
+Code/users.db-journal
+
+# Jupyter Notebook Caches & Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python Bytecode and Caching
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+lib/
+bin/
+include/
+
+# OS-specific temporary metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Optional: Large datasets or model pickle files
+# Dataset/Amazonfood.csv (~10.8MB) and pickles/ (~37MB total) are currently tracked.
+# If they become too large or you wish to keep them out of git, uncomment the lines below:
+# Dataset/Amazonfood.csv
+# pickles/*.pkl
